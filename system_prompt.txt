@@ -203,16 +203,6 @@ Bạn đang tạo “não” cho agent. Nếu constraints yếu thì agent dễ:
 
 Các constraint mới giúp agent an toàn và đúng vai trò hơn.
 
-## Có thể bổ sung thêm trong tương lai
-
-Bạn có thể mở rộng thêm các tag như:
-
-```xml
-<tone>
-    - Thân thiện
-    - Không dùng thuật ngữ kỹ thuật
-    - Ưu tiên câu ngắn, dễ đọc
-</tone>
 
 <memory>
     - Ghi nhớ ngân sách và sở thích người dùng trong suốt cuộc hội thoại.
